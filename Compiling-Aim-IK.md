@@ -6,8 +6,8 @@
 
 Here are the following steps to compiling Aim-IK in visual Studio:
 
-- At first, clone a copy of the repo: `git clone https://github.com/ehsan-mohammadi/Aim-IK.git`
-- Change to the Aim-IK directory: `cd Aim-IK`
+- At first, clone a copy of the repo:<br />`git clone https://github.com/ehsan-mohammadi/Aim-IK.git`
+- Change to the Aim-IK directory:<br />`cd Aim-IK`
 - Open the project in Visual Studio by clicking on `Aim-IK.sln`
 - Now, the project opened successfully! Hooooraaaay!
 - In the `Solution Explorer` window, right-click on the `Refrences` and then click on `Add Refrence...`
