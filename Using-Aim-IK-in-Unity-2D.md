@@ -22,12 +22,12 @@ Here are the following steps to using Aim-IK in Unity-2D:
   - In the `Part` property, select the head rig (Or sprite).
   - Another property is `Position Offset`. You can use it to set the eye position offset to the head character.
   - The next property is `Rotation Offset`. You can use it to set the rotation offset to the head.
-  - So if you want to limit the head rotation in the z axis between two `Min` and `Max` variables, you can use the `Head Limit Rotation` option (**NOTE:** if you want to limit the rotation, enable `Active` check-box).
+  - So if you want to limit the head rotation in the z axis between two `Min` and `Max` variables, you can use the `Head Limit Rotation` option (**NOTE:** If you want to limit the rotation, enable `Active` check-box).
 - OK, now press `Run` and you see the head of the character, looks at the target. Cool!
 - And the last property is `Chest Parts`. It's an array that you can choose other chest parts that you want to look at the target.
   - In the `Part` property, select part rig (Or sprite).
   - In the `Position Offset` property, set position offset to the part.
-  - In the `Rotation Offset` property, set the rotation offset to the part.
+  - In the `Rotation Offset` property, set rotation offset to the part.
   - In the `Limit Rotation` property, limit the part rotation in the z axis between two `Min` and `Max` variables.
 
 ## Using Head Gizmos 2D
