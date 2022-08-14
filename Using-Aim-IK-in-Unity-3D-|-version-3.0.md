@@ -6,7 +6,7 @@
 
 Here are the following steps to using Aim-IK in Unity-3D:
 
-- At first, create a new project in Unity-3D.
+- At first, create a new project in Unity.
 - Add your `Rigged` model.
 - Download Aim-IK from the Package Manager or [`Aim-IK.unitypackage`](https://github.com/ehsan-mohammadi/Aim-IK/releases/download/Version-3.0/Aim-IK.unitypackage) file.
   - If you downloaded `Aim-IK.unitypackage` file, go to Unity. In the `Assets` folder, press right-click and then click on `Import package > Custom Package...`. Then choose `Aim-IK.unitypackage` and click on `Import` button.
