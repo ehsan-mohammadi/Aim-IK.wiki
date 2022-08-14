@@ -22,4 +22,4 @@ Here are the following steps to using Aim-IK in Unity-3D:
   - By using the `Limit Rotation` option, you can set a limitation on the head rotation in each axis between two `Min` and `Max` variables. So if you want to limit the head rotation in the z-axis between two `Min` and `Max` variables, you can use the `Head > Limit Rotation > Z Axis` option (**NOTE:** If you want to limit the rotation, enable `Is Limit Rotation` check-box).
   - The last option is `Gizmos`. It draws an eye-line in the editor menu to the target in order to show the aim direction (**NOTE:** If you want to draw gizmos, enable `Is Show` check-box).
 - In the `Spine` property, you can add an array of spines. All the options are the same as the `Head` property.
-- And the last property is `Smooth Look At`. By enabling it, the character looks at the target smoothly.
+- And the last property is `Smooth Look At`. By enabling it, the character looks at the target smoothly (The standard value of Smooth Time is between `[0, 1]`. By increasing it, the character looks at the target faster).
